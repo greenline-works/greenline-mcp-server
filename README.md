@@ -94,8 +94,8 @@ The server validates the key on startup. A missing or malformed value (no `:` se
 | **Tasks** | `create_task`, `update_task`, `move_task` |
 | **Labels** | `create_label`, `get_label`, `update_label` |
 
-User-facing docs with example prompts: <https://docs.greenline.works/mcp>.
-Full input/output schemas: <https://docs.greenline.works/api>.
+Every tool's parameters, with an example prompt for each: <https://docs.greenline.works/mcp>.
+The REST API behind the tools, which names some parameters differently: <https://docs.greenline.works/api>.
 
 ## Prompts
 
